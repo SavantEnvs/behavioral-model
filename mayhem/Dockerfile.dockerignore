@@ -1,0 +1,3 @@
+# BuildKit uses this instead of upstream's root .dockerignore (which drops .git) when building
+# -f mayhem/Dockerfile. Keep the full repo incl. .git history; drop only local build output.
+build/

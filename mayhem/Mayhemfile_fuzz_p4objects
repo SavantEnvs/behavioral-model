@@ -1,0 +1,11 @@
+project: savantenvs/behavioral-model
+target: fuzz_p4objects
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_p4objects/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_p4objects
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,11 @@
+project: savantenvs/behavioral-model
+target: fuzz_runtime_tables
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_runtime_tables/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_runtime_tables
+    libfuzzer: true
+    timeout: 5
